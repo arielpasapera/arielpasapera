@@ -1,16 +1,29 @@
-## Hi there 👋
+## 👋 Hi, I'm Ariel
 
-<!--
-**arielpasapera/arielpasapera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Petroleum Engineering student** at the **University of Buenos Aires (UBA)** with a strong interest in **integrating engineering, programming, and data** to build practical software solutions.
 
-Here are some ideas to get you started:
+I work primarily with **Python**, focusing on **automation, backend development, data analysis, and machine learning**. I enjoy solving complex problems, designing clean logic, and working with structured data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technologies
+- Python
+- Git / GitHub
+- Pandas, NumPy
+- Scikit-learn (learning)
+- Django / FastAPI
+- SQL 
+
+---
+
+### 📂 Featured Projects
+- 🎮 **Bingo Game (Python)**  
+  Full Python implementation (~480 lines) focused on game logic, state management, and rule validation.
+
+---
+
+### 🎯 Goals
+Seeking **junior / trainee opportunities** in **software development, backend, data, or machine learning roles**.
+
+📫 **Contact**
+- LinkedIn: www.linkedin.com/in/arielpasapera
